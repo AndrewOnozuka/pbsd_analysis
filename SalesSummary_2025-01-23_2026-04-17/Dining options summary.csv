@@ -1,0 +1,21 @@
+Dining option,Orders,Net sales,Discount amount,Gross sales,Tax amount
+Delivery,93,2673.2,27.1,2700.3,36.52
+Dine In,9699,182017.82,2622.08,184646.69,952.57
+DoorDash Order,6,143.03,0.0,143.03,0.0
+Doordash - Takeout,12,263.44,0.0,263.44,0.0
+Grubhub Order,832,24574.28,4.29,24578.57,33.48
+Kiosk,8,138.16,2.99,141.15,0.0
+Lunchbox Takeout,4,76.49,8.0,84.49,0.0
+No Dining Option,4,5.98,0.0,5.98,0.0
+Olo Catering Dispatch Order,23,5013.29,0.0,5013.29,263.7
+Olo Catering Pickup Order,56,8449.36,6.98,8456.34,483.29
+Olo Dispatch Order,7,134.81,3.4,138.21,0.0
+Olo Pickup Order,5,92.68,0.0,92.68,3.09
+OneDine,12,196.07,4.27,200.34,1.52
+Online Ordering,2440,103198.5,2105.07,105303.57,370.89
+Phone Order,16,437.44,4.37,441.81,13.43
+To Go,139375,2724805.64,39884.27,2765328.51,11988.14
+Uber Eats- Takeout,13,240.68,0.0,240.68,3.39
+UberEats Order,27,406.88,7.26,414.14,6.92
+ezCater Order,47,638.52,1.26,639.78,1.29
+Total,152679,3053506.27,44681.34,3098833.00,14158.23
